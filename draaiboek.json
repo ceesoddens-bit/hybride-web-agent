@@ -1,0 +1,28 @@
+[
+    {
+        "action": "goto",
+        "url": "https://quotes.toscrape.com/"
+    },
+    {
+        "action": "click",
+        "selector": "a[href='/login']"
+    },
+    {
+        "action": "fill",
+        "selector": "#username",
+        "value": "CeesDeBot"
+    },
+    {
+        "action": "fill",
+        "selector": "#password",
+        "value": "SuperGeheim123"
+    },
+    {
+        "action": "press",
+        "key": "Enter"
+    },
+    {
+        "action": "ai_task",
+        "instruction": "We zijn nu ingelogd. Zoek op deze pagina naar een quote die over de waarheid ('truth') gaat. Geef me de tekst van die quote en vertel me wie de auteur is."
+    }
+]
